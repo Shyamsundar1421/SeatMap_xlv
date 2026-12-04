@@ -1,0 +1,6 @@
+{
+  "name": "SeatMap",
+  "description": "Standalone browser-based spatial seating layout and venue mapping workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
